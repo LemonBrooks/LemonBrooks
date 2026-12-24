@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi all, I'm LemonBrooks 🧪
 
-<!--
-**LemonBrooks/LemonBrooks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer · HTML & CSS
 
-Here are some ideas to get you started:
+Hi there! I'm a self-taught developer. Working mostly in C++. Learning Mandarin & Italian. 🛰️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Go & PostgreSQL, Rust & WebAssembly, Python & pandas, Python & SQL, Python & FastAPI
+
+**Random fact:** I prefer tabs, but I will not fight you about it.
+
+**What I'm up to:** Learning TypeScript and Scala; Exploring testing; Building a data pipeline.
+
+**A few things about me:** Full-stack engineer · HTML & CSS.
+
+**Spoken languages:** Speaks Swedish
